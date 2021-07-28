@@ -5,8 +5,11 @@ Latest release uses the update.sh (link here https://drive.google.com/file/d/1xr
 Changes from ArkOS Final.
 
 Updated RetroArch to 1.9.6
+
 Added the SNES Superfaust core
+
 Added support for the Amstrad GX4000 console
+
 Added the M3U generator scripts from the V build thanks to Christian see release v1.7 (05/20/2021) on the RG351V changelog 
 
 Known issue.
