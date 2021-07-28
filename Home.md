@@ -1,5 +1,7 @@
 Welcome to the wummle arkos fork wiki!
 
+Please Note this fork is only for the RG351M/P the RG351V is still being supported by the original author here https://github.com/christianhaitian/arkos
+
 Latest release uses the update.sh (link here https://drive.google.com/file/d/1xruAtB5-euyzXfAHA77YxTTibGo19w9o/view?usp=sharing ) file running via a filemanager on the RG351M/P to download the latest update and change the update path to this repository. See youtube video https://www.youtube.com/watch?v=Y9wxFIOhn4g
 
 Changes from ArkOS Final.
