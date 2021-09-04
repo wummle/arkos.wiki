@@ -13,11 +13,16 @@ Wofenstein 3D standalone starts in 640x480 but this can be changed in the games 
 **09/04/2021**
 
 Updated Retroarch and Rertroarch32 to 1.9.8
+
 Added ecwolf standalone
+
 Added PortMaster to Options/Tool section thank you christian (See https://github.com/christianhaitian/arkos/wiki/PortMaster for more info)
+
 Added Wolfenstein system to Emulationstation
+
 Added genesis_plus_gx_wide 64bit as a selectable core for Sega Genesis and Sega Megadrive systems. (https://www.libretro.com/index.php/genesis-plus-gx-wide-now-available-for-libretroretroarch/)
    * It's also been added for Sega Master System and Sega CD as there's been reports that it works for some games on these systems as well.
+
 Updated PPSSPP to 1.11.3
 
 
