@@ -12,6 +12,8 @@ Wofenstein 3D standalone starts in 640x480 but this can be changed in the games 
 
 **09/04/2021**
 
+Video of features and guide to wolfenstien 3d resolution change : https://www.youtube.com/watch?v=4gbIcwdsha0
+
 Updated Retroarch and Rertroarch32 to 1.9.8
 
 Added ecwolf standalone
