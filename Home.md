@@ -6,9 +6,14 @@ Please Note this fork is only for the RG351M/P the RG351V is still being support
 
 The function PS1 - Show only M3U files doesn't work you need to edit the etc\emulationstation\es_systems.cfg PSX section to remove the files types you dont want listed in the PS1 section
 
-EasyRPG is currently broken
 
-Wofenstein 3D standalone starts in 640x480 but this can be changed in the games options and it saves after that also the map key in unbound this can also be fixed in the game options
+Wolfenstein 3D standalone starts in 640x480 but this can be changed in the games options and it saves after that also the map key in unbound this can also be fixed in the game options
+
+**09/05/2021**
+
+Missing cue in playstation in es_systems.cfg
+
+EasyRPG fixed thank you Christian Haitian for pointing me in the right direction :)
 
 **09/04/2021**
 
