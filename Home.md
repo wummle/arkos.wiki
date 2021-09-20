@@ -11,7 +11,7 @@ Wolfenstein 3D standalone starts in 640x480 but this can be changed in the games
 
 **09/05/2021**
 
-Missing cue in playstation in es_systems.cfg
+Missing cue in playstation in es_systems.cfg fixed
 
 EasyRPG fixed thank you Christian Haitian for pointing me in the right direction :)
 
