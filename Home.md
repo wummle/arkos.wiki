@@ -16,9 +16,13 @@ don't update themeMaster it gets seems to be the OGS version and breaks it
 **21/10/2021**
 
 Updated RetroArch and RetroArch32 to 1.9.11
+
 Updated Emulation Station
+
 Added ThemeMaster to options tools don't update this the update it gets seems to be the OGS version and breaks it
+
 Added Sateliview
+
 Added Astrocade
 
 **09/05/2021**
