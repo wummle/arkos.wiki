@@ -10,7 +10,7 @@ The function PS1 - Show only M3U files doesn't work you need to edit the etc\emu
 Wolfenstein 3D standalone starts in 640x480 but this can be changed in the games options and it saves after that also the map key is unbound this can also be fixed in the game options
 
 
-don't update themeMaster it gets seems to be the OGS version and breaks it
+don't update themeMaster the version it updates to seems to be the OGS version
 
 
 **21/10/2021**
