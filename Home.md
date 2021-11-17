@@ -12,6 +12,15 @@ Wolfenstein 3D standalone starts in 640x480 but this can be changed in the games
 
 don't update themeMaster the version it updates to seems to be the OGS version
 
+**17/11/2021**
+
+Update RetroArch and RetroArch32 to 1.9.13
+
+Updated Emulation Station display settings were missing
+
+Updated PPSSPP to newer commit of 1.12.13 
+
+Cleared cache files in /var to make room for future updates
 
 **21/10/2021**
 
