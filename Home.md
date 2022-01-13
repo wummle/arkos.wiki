@@ -9,8 +9,17 @@ The function PS1 - Show only M3U files doesn't work you need to edit the etc\emu
 
 Wolfenstein 3D standalone starts in 640x480 but this can be changed in the games options and it saves after that also the map key is unbound this can also be fixed in the game options
 
+**14/01/2022**
 
+Update RetroArch and RetroArch32 to 1.9.14
 
+Add Megaduck system
+
+Add Retroarch32 GPSP Gameboy advance core as requested
+
+Add Retroarch NP2KAI core for PC98 as requested
+
+Found that on latest retroarch GX4000 runs slow so now launch this system with RetroArch 1.9.6 
 
 **17/11/2021**
 
