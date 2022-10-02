@@ -9,6 +9,10 @@ The function PS1 - Show only M3U files doesn't work you need to edit the etc\emu
 
 Wolfenstein 3D standalone starts in 640x480 but this can be changed in the games options and it saves after that also the map key is unbound this can also be fixed in the game options
 
+**02/10/2022**
+
+Updated info files in retroarch to make save states work for the rumble cores and added mgba core to GBC as requested
+
 **06/06/2022**
 
 Updated SDL libraries to allow games like Celeste and Timespinners to work 
