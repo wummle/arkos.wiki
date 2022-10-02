@@ -13,6 +13,8 @@ Wolfenstein 3D standalone starts in 640x480 but this can be changed in the games
 
 Updated info files in retroarch to make save states work for the rumble cores and added mgba core to GBC as requested
 
+If after doing the update the save states still dont work in retroarch and retroarch32 go to online updater and select update core info files
+
 **06/06/2022**
 
 Updated SDL libraries to allow games like Celeste and Timespinners to work 
