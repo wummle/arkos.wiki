@@ -6,8 +6,18 @@ Please Note this fork is only for the RG351M/P the RG351V is still being support
 
 The function PS1 - Show only M3U files doesn't work you need to edit the etc\emulationstation\es_systems.cfg PSX section to remove the files types you dont want listed in the PS1 section
 
+**03/03/2023**
 
-Wolfenstein 3D standalone starts in 640x480 but this can be changed in the games options and it saves after that also the map key is unbound this can also be fixed in the game options
+Thanks to Slayer366
+
+Add GZDoom, update oga_controls quitter, set ecwolf default res to 480x320
+
+Fixed oga_controls in opt/quitter
+
+Update PPSSPP to v1.14.4
+
+update RetroArch to 1.14.0
+
 
 **02/10/2022**
 
