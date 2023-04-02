@@ -5,6 +5,7 @@ Please Note this fork is only for the RG351M/P the RG351V is still being support
 **Known issues**
 
 The function PS1 - Show only M3U files doesn't work you need to edit the etc\emulationstation\es_systems.cfg PSX section to remove the files types you dont want listed in the PS1 section
+
 **30/03/2023**
 
 Thanks to Slayer366
