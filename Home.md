@@ -5,6 +5,23 @@ Please Note this fork is only for the RG351M/P the RG351V is still being support
 **Known issues**
 
 The function PS1 - Show only M3U files doesn't work you need to edit the etc\emulationstation\es_systems.cfg PSX section to remove the files types you dont want listed in the PS1 section
+**30/03/2023**
+
+Thanks to Slayer366
+
+Update SDL2 to v2.0.26.2
+
+Update RetroArch to v1.15.0
+
+Add Swanstation core for PSX
+
+Update Mupen64Plus
+
+Fix/Update GZDoom to reflect new SDL2-2.0.26.2
+
+Update filebrowser CLI executable
+
+Update Drastic and ScummVM launch scripts
 
 **03/03/2023**
 
