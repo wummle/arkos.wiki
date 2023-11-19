@@ -6,6 +6,17 @@ Please Note this fork is only for the RG351M/P the RG351V is still being support
 
 The function PS1 - Show only M3U files doesn't work you need to edit the etc\emulationstation\es_systems.cfg PSX section to remove the files types you dont want listed in the PS1 section
 
+05/11/2023
+
+Thanks again to Slayer366
+
+Update Retroarch to v1.16.0
+Update PPSSPP to v1.16.6
+Update Fake08 standalone Pico-8 emulator
+Update pico8.sh script to address inability to quit Fake08 Pico-8 emulator (gptokeyb -1 should have been gptokeyb -sudokill)
+Update flycast libretro cores
+Update reicast libretro cores
+
 26/08/2023
 
 Thanks to Slayer366
