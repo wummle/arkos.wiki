@@ -11,11 +11,17 @@ The function PS1 - Show only M3U files doesn't work you need to edit the etc\emu
 Thanks again to Slayer366
 
 Update Retroarch to v1.16.0
+
 Update PPSSPP to v1.16.6
+
 Update Fake08 standalone Pico-8 emulator
+
 Update pico8.sh script to address inability to quit Fake08 Pico-8 emulator (gptokeyb -1 should have been gptokeyb -sudokill)
+
 Update flycast libretro cores
+
 Update reicast libretro cores
+
 
 26/08/2023
 
@@ -24,41 +30,68 @@ Thanks to Slayer366
 
 
 Add quicknes core for NES and Famicom Disk System
+
 Add fceumm core to Famicom system
+
 Add supafaust core for SNES
+
 Add 32bit gpsp core for GBA
+
 Add A5200 core as additional core for Atari 5200
+
 Add puae2021 core for Amiga
+
 Add Gearsystem and picodrive cores for Sega Master System
+
 Add Gearsystem core for Game Gear
+
 Add gearcoleco core for colecovision \n"
+
 Add fbneo as optional core for NeoGeo CD
+
 Add coolCV core for colecovision
+
 Add race core for SNK - NeoGeo Pocket & NeoGeo Pocket Color
+
 Add Fake08 emulator for PICO-8
+
 Update cap32 core for Amstrad CPC and GX4000
 
 Add Arduboy
+
 Add vic20 as separate system
+
 Add microvision
+
 Add mame2003_plus to arcade, cps1, cps2, and cps3
 
 Update ECWolf to 1.4.1 and add mods support
 
 Rebuild retroarch and retroarch32 v1.15.0 to resolve microstutter issues
+
 Add retroarch video filters
+
 Add retroarch audio filters
 
+
 Add prg, d71, d81, nib, tap, and vsf support for C64
+
 Add sgd support for Genesis and MD
+
 Add chd support for Amiga CD32
+
 Add .cmd extension support for PC98
+
 Add .mov extension for video player
+
 Add cpc and 7z support for Amstrad CPC
+
 Add 7z support for NeoGeo Pocket and NeoGeo Pocket Color
 
 Add GLideN64 plugin for mupen64plus standalone
+
 Update OpenBOR
+
 Update PPSSPPSDL to v1.15.3-26
 
 Update NesBox Theme
@@ -66,11 +99,15 @@ Update NesBox Theme
 Add tool to remove ._ Mac files
 
 Change mednafen_vb options CPU emulation to fast (VirtualBoy)
+
 Enable Threaded DSP for 3DO by default
+
 Default mgba libretro emulator governor to performance
+
 Force the use of older SDL2 for hypseus due to audio sync issue
 
 Updates for Duckstation (PSX)
+
 Add widescreen mode support for mupen64plus-glide64mk2
 
 Install and link new SDL 2.0.2800.2 (aka SDL 2.0.28.2)
