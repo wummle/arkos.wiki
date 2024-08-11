@@ -2,9 +2,11 @@ Welcome to the wummle arkos fork wiki!
 
 Please Note this fork is only for the RG351M/P the RG351V is still being supported by the original author here https://github.com/christianhaitian/arkos
 
-**Known issues**
+11/08/2024 
 
-The function PS1 - Show only M3U files doesn't work you need to edit the etc\emulationstation\es_systems.cfg PSX section to remove the files types you dont want listed in the PS1 section
+Full install image created by Slayer366 with all updates up till 11/08/2024
+
+download links [Media fire](https://www.mediafire.com/file_premium/brbg76vp1whtq15/ArkOS_RG351P_wuMMLe_Slayer366_07052024.img.xz/file) and [Google Drive](https://drive.google.com/file/d/1_wrPQ0eYRkjbkElK8GEUPzr1jNmzbaH_/view?usp=drive_link)
 
 05/11/2023
 
